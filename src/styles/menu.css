@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+
+.CARDÁPIO {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 125px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   position: absolute;
+  top: 150%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.retanguloLU{
+    height: 400PX;
+    width: 320PX;
+    background-color: red;
+    border-radius: 15px;
+    position: absolute;
+  top: 200%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+.CLU {
+    height:200 ;
+    width: 160;
+    border-radius: 15px;
+    position: absolute;
+  top: 186%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+.TLU {
+    background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 220%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+
+.retanguloMU {
+     height: 400PX;
+    width: 320PX;
+    background-color: black;
+    border-radius: 15px;
+    position: absolute;
+  top: 200%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.CMU {
+    height:200 ;
+    width: 160;
+    border-radius: 15px;
+    position: absolute;
+  top: 186%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.TMU {
+     background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 220%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.retanguloRU {
+   height: 400PX;
+    width: 320PX;
+    background-color: blue;
+    border-radius: 15px;
+    position: absolute;
+  top: 200%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.CRU {
+    height:200 ;
+    width: 160;
+    border-radius: 15px;
+    position: absolute;
+  top: 186%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.TRU {
+     background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 220%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.retanguloLD {
+    height: 400PX;
+    width: 320PX;
+    background-color: blue;
+    border-radius: 15px;
+    position: absolute;
+  top: 275%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+.CLD {
+    height:200 ;
+    width: 160;
+    border-radius: 15px;
+    position: absolute;
+  top: 261%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+.TLD {
+     background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 295%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+}
+
+.retanguloMD {
+     height: 400PX;
+    width: 320PX;
+    background-color: black;
+    border-radius: 15px;
+    position: absolute;
+  top: 275%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.CMD {
+    height:200 ;
+    width: 160;
+    border-radius: 15px;
+    position: absolute;
+  top: 261%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.TMD {
+     background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 295%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.retanguloRD {
+    height: 400PX;
+    width: 320PX;
+    background-color: red;
+    border-radius: 15px;
+    position: absolute;
+  top: 275%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.CRD {
+    height:200 ;
+    width: 160;
+     border-radius: 15px;
+    position: absolute;
+  top: 261%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.TRD {
+     background-color: white;
+    text-align: center;
+    padding: 0;
+    font-size: 40px;
+    border-radius: 15px;
+     position: absolute;
+  top: 295%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
